@@ -20,7 +20,8 @@
 * **Выбор оболочки при установке:** поддержка нескольких DE на выбор прямо из инсталлятора (`Cinnamon`, `KDE Plasma`, `XFCE`, `Hyprland`).
 * **Звуковой стек и оформление:** преднастроенный `PipeWire` + `WirePlumber`, авторский саунд-пак системных звуков и эксклюзивный набор обоев.
 * **Репозиторий пакетов:** официальные `.rpm`-пакеты проекта размещаются в [`unicohji/hardstyleSYS-repo`](https://github.com/unicohji/hardstyleSYS-repo).
-**Релиз в январе 2028 года.**
+
+**(Релиз в январе 2028 года.)**
 
 ---
 
@@ -34,7 +35,8 @@
 * **Multi-DE Installer:** Choose your preferred desktop environment right during installation (`Cinnamon`, `KDE Plasma`, `XFCE`, `Hyprland`).
 * **Audio Stack & Visuals:** Pre-configured `PipeWire` + `WirePlumber`, custom hardstyle/retro system sound pack, and original wallpaper collection.
 * **Package Repository:** Official `.rpm` packages are hosted in [`unicohji/hardstyleSYS-repo`](https://github.com/unicohji/hardstyleSYS-repo).
-**Release in January 2028.**
+
+**(Release in January 2028.)**
 
 ---
 
@@ -48,4 +50,5 @@ A **HardstyleSYS** egy **Fedora** alapú egyedi **Linux**-disztribúció, amely 
 * **Több asztali környezet támogatása:** A kívánt felület (`Cinnamon`, `KDE Plasma`, `XFCE`, `Hyprland`) közvetlenül a telepítőben választható ki.
 * **Hangrendszer és megjelenés:** Előre beállított `PipeWire` + `WirePlumber`, egyedi rendszerhang-csomag és saját fotókból álló háttérkép-gyűjtemény.
 * **Csomagtároló:** A hivatalos `.rpm` csomagok a [`unicohji/hardstyleSYS-repo`](https://github.com/unicohji/hardstyleSYS-repo) tárolóban érhetők el.
-**Megjelenés 2028 januárjában.**
+
+**(Megjelenés 2028 januárjában.)**
