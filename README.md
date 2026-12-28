@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="изображение" src="" /><div align="center">
+<img width="256" height="256" alt="изображение" src="" /><div align="center">
   <h1>HardstyleSYS</h1>
   <p><b>Статус / Status / Állapot: v0.1.0 [IN DEV]</b></p>
   <p>
@@ -12,14 +12,15 @@
 
 ## Русский🇷🇺
 
-**HardstyleSYS** — кастомный дистрибутив **Linux** на базе **Fedora**, разрабатываемый с фокусом на чистую воспроизводимую сборку, выбор окружения рабочего стола при установке (**Cinnamon**, **KDE Plasma**, **XFCE**, **Hyprland**), настроенный звуковой стек **PipeWire** и авторское визуальное оформление (саунд-пак системных звуков, обои с авторской фотографией и маскот).
+**HardstyleSYS** — универсальный кастомный дистрибутив **Linux** для **ПК (`x86_64`)** и **мобильных устройств (`aarch64`)** на базе **Fedora** и **postmarketOS**, разрабатываемый с фокусом на чистую воспроизводимую сборку, выбор окружения рабочего стола при установке (**Cinnamon**, **KDE Plasma**, **XFCE**, **Hyprland**, **Phosh**), настроенный звуковой стек **PipeWire** и авторское визуальное оформление (саунд-пак системных звуков, обои с авторской фотографией и маскот).
 
 ### Особенности архитектуры
 
-* **Воспроизводимая сборка:** собирается через декларативные профили Fedora Kickstart и нативные `.rpm`-пакеты без слепков с живых машин, фиксированных UUID и одинаковых SSH-ключей.
+* **Воспроизводимая сборка (ПК `x86_64`):** собирается через декларативные профили Fedora Kickstart и нативные `.rpm`-пакеты без слепков с живых машин, фиксированных UUID и одинаковых SSH-ключей.
 * **Выбор оболочки при установке:** поддержка нескольких DE на выбор прямо из инсталлятора (`Cinnamon`, `KDE Plasma`, `XFCE`, `Hyprland`).
+* **Мобильная версия (`HardstyleSYS Mobile`, `aarch64`):** отдельная редакция для смартфонов и планшетов (тестовые устройства: **Xiaomi Redmi 10C / `xiaomi-fog`**, **ASUS ZenPad 8.0**) с адаптивными оболочками (`Phosh`, `XFCE4 Mobile`), мастером первоначальной настройки (OOBE) и оптимизацией под 2–4 ГБ ОЗУ (`zram`).
 * **Звуковой стек и оформление:** преднастроенный `PipeWire` + `WirePlumber`, авторский саунд-пак системных звуков и эксклюзивный набор обоев.
-* **Репозиторий пакетов:** официальные `.rpm`-пакеты проекта размещаются в [`unicohji/hardstyleSYS-repo`](https://github.com/unicohji/hardstyleSYS-repo).
+* **Репозиторий пакетов:** официальные `.rpm`-пакеты проекта размещаются в [`unicohji/hardstyleSYS-repo`](https://github.com).
 
 **(Релиз в январе 2028 года.)**
 
@@ -27,14 +28,15 @@
 
 ## English🇬🇧
 
-**HardstyleSYS** is a custom **Linux** distribution based on **Fedora**, engineered with clean reproducible builds, multi-DE installer support (**Cinnamon**, **KDE Plasma**, **XFCE**, **Hyprland**), pre-configured **PipeWire** audio stack, and original artwork (custom system sound pack, original photography wallpapers, and mascot).
+**HardstyleSYS** is a universal custom **Linux** distribution for **PCs (`x86_64`)** and **mobile devices (`aarch64`)** based on **Fedora** and **postmarketOS**, engineered with clean reproducible builds, multi-DE installer support (**Cinnamon**, **KDE Plasma**, **XFCE**, **Hyprland**, **Phosh**), pre-configured **PipeWire** audio stack, and original artwork (custom system sound pack, original photography wallpapers, and mascot).
 
 ### Key Features
 
-* **Reproducible Builds:** Built via declarative Fedora Kickstart profiles and native `.rpm` packages — zero live-system clones, hardcoded UUIDs, or shared SSH host keys.
+* **Reproducible Builds (PC `x86_64`):** Built via declarative Fedora Kickstart profiles and native `.rpm` packages — zero live-system clones, hardcoded UUIDs, or shared SSH host keys.
 * **Multi-DE Installer:** Choose your preferred desktop environment right during installation (`Cinnamon`, `KDE Plasma`, `XFCE`, `Hyprland`).
+* **Mobile Edition (`HardstyleSYS Mobile`, `aarch64`):** A dedicated edition for smartphones and tablets (target/test devices: **Xiaomi Redmi 10C / `xiaomi-fog`**, **ASUS ZenPad 8.0**), featuring touch-friendly environments (`Phosh`, `XFCE4 Mobile`), an Out-Of-Box Experience (OOBE) setup wizard, and memory tuning (`zram`) for 2–4 GB RAM devices.
 * **Audio Stack & Visuals:** Pre-configured `PipeWire` + `WirePlumber`, custom hardstyle/retro system sound pack, and original wallpaper collection.
-* **Package Repository:** Official `.rpm` packages are hosted in [`unicohji/hardstyleSYS-repo`](https://github.com/unicohji/hardstyleSYS-repo).
+* **Package Repository:** Official `.rpm` packages are hosted in [`unicohji/hardstyleSYS-repo`](https://github.com).
 
 **(Release in January 2028.)**
 
@@ -42,13 +44,14 @@
 
 ## Magyar🇭🇺
 
-A **HardstyleSYS** egy **Fedora** alapú egyedi **Linux**-disztribúció, amely tiszta, reprodukálható felépítésre, telepítéskor választható asztali környezetekre (**Cinnamon**, **KDE Plasma**, **XFCE**, **Hyprland**), előre konfigurált **PipeWire** hangrendszerre, valamint saját készítésű grafikákra és hangcsomagra épül.
+A **HardstyleSYS** egy univerzális, egyedi **Linux**-disztribúció **számítógépekre (`x86_64`)** és **mobileszközökre (`aarch64`)** **Fedora** és **postmarketOS** alapokon, amely tiszta, reprodukálható felépítésre, telepítéskor választható asztali környezetekre (**Cinnamon**, **KDE Plasma**, **XFCE**, **Hyprland**, **Phosh**), előre konfigurált **PipeWire** hangrendszerre, valamint saját készítésű grafikákra és hangcsomagra épül.
 
 ### Főbb jellemzők
 
-* **Reprodukálható build:** Deklaratív Fedora Kickstart profilokkal és natív `.rpm` csomagokkal készül — élő rendszermásolatok, beégetett UUID-k és közös SSH-kulcsok nélkül.
+* **Reprodukálható build (PC `x86_64`):** Deklaratív Fedora Kickstart profilokkal és natív `.rpm` csomagokkal készül — élő rendszermásolatok, beégetett UUID-k és közös SSH-kulcsok nélkül.
 * **Több asztali környezet támogatása:** A kívánt felület (`Cinnamon`, `KDE Plasma`, `XFCE`, `Hyprland`) közvetlenül a telepítőben választható ki.
+* **Mobil kiadás (`HardstyleSYS Mobile`, `aarch64`):** Külön kiadás okostelefonokra és táblagépekre (teszteszközök: **Xiaomi Redmi 10C / `xiaomi-fog`**, **ASUS ZenPad 8.0**) érintőképernyőre optimalizált felületekkel (`Phosh`, `XFCE4 Mobile`), első indításkori beállítóvarázslóval (OOBE) és 2–4 GB RAM-ra szabott `zram` optimalizálással.
 * **Hangrendszer és megjelenés:** Előre beállított `PipeWire` + `WirePlumber`, egyedi rendszerhang-csomag és saját fotókból álló háttérkép-gyűjtemény.
-* **Csomagtároló:** A hivatalos `.rpm` csomagok a [`unicohji/hardstyleSYS-repo`](https://github.com/unicohji/hardstyleSYS-repo) tárolóban érhetők el.
+* **Csomagtároló:** A hivatalos `.rpm` csomagok a [`unicohji/hardstyleSYS-repo`](https://github.com) tárolóban érhetők el.
 
 **(Megjelenés 2028 januárjában.)**
