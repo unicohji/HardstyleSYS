@@ -1,4 +1,4 @@
-<img width="256" height="256" alt="изображение" src="" /><div align="center">
+<img width="256" height="256" alt="изображение" src="assets/logo.png" /><div align="center">
   <h1>HardstyleSYS</h1>
   <p><b>Статус / Status / Állapot: v0.1.0 [IN DEV]</b></p>
   <p>
