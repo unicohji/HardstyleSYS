@@ -1,4 +1,5 @@
-<img width="256" height="256" alt="изображение" src="assets/logo.png" /><div align="center">
+<div align="center">
+  <img width="256" height="256" alt="HardstyleSYS" src="assets/logo.png" />
   <h1>HardstyleSYS</h1>
   <p><b>Статус / Status / Állapot: v0.1.0 [IN DEV]</b></p>
   <p>
@@ -7,6 +8,7 @@
     <a href="#magyar">Magyar🇭🇺</a>
   </p>
 </div>
+
 
 ---
 
